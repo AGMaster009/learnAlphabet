@@ -1,0 +1,124 @@
+
+body {
+  text-align: center;
+  font-family: Arial, sans-serif;
+  background-color: #f0f8ff;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f0f8ff 0%, #e0e7ff 100%);
+  animation: bgFadeIn 1.5s ease;
+}
+
+h1 {
+  margin-top: 20px;
+  color: #333;
+  font-size: 2.8rem;
+  letter-spacing: 2px;
+  text-shadow: 1px 2px 8px #b3c6ff;
+  animation: fadeInDown 1s cubic-bezier(.68,-0.55,.27,1.55);
+}
+
+#display-area {
+  margin: 20px auto;
+  padding: 20px;
+  border: 2px solid #aaa;
+  width: 500px;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.15);
+  transition: box-shadow 0.4s;
+  animation: popIn 0.8s cubic-bezier(.68,-0.55,.27,1.55);
+}
+
+#display-area img {
+  width: 200px;
+  height: 200px;
+  margin: 10px;
+  border-radius: 20px;
+  box-shadow: 0 4px 16px 0 rgba(70, 130, 180, 0.15);
+  background: #f8fbff;
+  animation: imgBounce 0.7s cubic-bezier(.68,-0.55,.27,1.55);
+}
+
+.img-fadein {
+  animation: imgFadeIn 0.7s cubic-bezier(.68,-0.55,.27,1.55);
+}
+
+@keyframes imgFadeIn {
+  0% { opacity: 0; transform: scale(0.7) rotate(-8deg); }
+  70% { opacity: 1; transform: scale(1.08) rotate(2deg); }
+  100% { opacity: 1; transform: scale(1) rotate(0); }
+}
+
+
+#example-text {
+  font-size: 18px;
+  color: #444;
+  margin-top: 10px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  animation: fadeInUp 0.8s cubic-bezier(.68,-0.55,.27,1.55);
+}
+
+#alphabet-buttons {
+  margin-top: 30px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+}
+
+#alphabet-buttons button {
+  margin: 5px;
+  padding: 10px 15px;
+  font-size: 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  background-color: #87cefa;
+  border: none;
+  transition: background 0.3s;
+  box-shadow: 0 2px 8px 0 rgba(135, 206, 250, 0.15);
+  font-weight: 600;
+  letter-spacing: 1px;
+  animation: btnPopIn 0.7s cubic-bezier(.68,-0.55,.27,1.55);
+}
+
+#alphabet-buttons button:hover {
+  background-color: #4682b4;
+  color: white;
+  transform: scale(1.08) rotate(-2deg);
+  box-shadow: 0 4px 16px 0 rgba(70, 130, 180, 0.25);
+}
+
+/* Animations */
+@keyframes fadeInDown {
+  0% { opacity: 0; transform: translateY(-40px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeInUp {
+  0% { opacity: 0; transform: translateY(40px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes popIn {
+  0% { opacity: 0; transform: scale(0.7); }
+  80% { opacity: 1; transform: scale(1.05); }
+  100% { opacity: 1; transform: scale(1); }
+}
+
+@keyframes imgBounce {
+  0% { opacity: 0; transform: scale(0.6) rotate(-10deg); }
+  70% { opacity: 1; transform: scale(1.1) rotate(2deg); }
+  100% { opacity: 1; transform: scale(1) rotate(0); }
+}
+
+@keyframes btnPopIn {
+  0% { opacity: 0; transform: scale(0.5) rotate(-10deg); }
+  80% { opacity: 1; transform: scale(1.1) rotate(2deg); }
+  100% { opacity: 1; transform: scale(1) rotate(0); }
+}
+
+@keyframes bgFadeIn {
+  0% { opacity: 0; }
+  100% { opacity: 1; }
+}

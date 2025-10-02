@@ -1,0 +1,31 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Click & Sing Alphabet</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <h1>Click & Sing Alphabet</h1>
+
+  <div id="display-area">
+  <img id="letter-img" src="" alt="Letter">
+  <p id="example-text">Click to start</p>
+  </div>
+
+  <div id="alphabet-buttons">
+    <!-- Alphabet Buttons A-Z -->
+    <script>
+      const alphabets = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ'.split('');
+      document.write(
+        alphabets.map(letter => `<button onclick="playAlphabet('${letter}')">${letter}</button>`).join('')
+      );
+    </script>
+  </div>
+
+  <audio id="audio-player" src=""></audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
